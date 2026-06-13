@@ -1,0 +1,44 @@
+# Redrob Hackathon — Submission Metadata
+team_name: "Antigravity"
+
+primary_contact:
+  name: "Varshith"
+  email: "varshith@example.com"   # Replace with your actual email
+  phone: "+91-9999999999"        # Replace with your actual phone number
+
+team_members:
+  - name: "Varshith"
+    email: "varshith@example.com"
+    role: "Team Leader / ML Engineer"
+
+github_repo: "https://github.com/varsh/cha/Antigravity_Submission"
+sandbox_link: "https://colab.research.google.com/" # Replace with your actual sandbox link
+
+reproduce_command: "python rank.py --candidates ../[PUB] India_runs_data_and_ai_challenge/[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local CPU machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini for coding assistant, code review, and structural alignment checking. No candidate data was fed to external LLMs.
+
+methodology_summary: |
+  A lightweight, high-performance rule-based matching ranker designed for fast execution under CPU constraints. Features extreme honeypot profile detection (using technology invention dates, duration mismatches, and anomalous skill sets) and target title alignment. Includes location, notice period, and behavioral/engagement multipliers (recruiter response rate, activity recency). Achieves deterministic ranking with tie-breaking and generates fact-based reasoning. Runtime is under 20 seconds for 100k candidates.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
