@@ -1,4 +1,4 @@
-# Antigravity Candidate Recommendation & Ranking Engine
+# Candidate Recommendation & Ranking Engine
 
 This repository contains the source code, metadata, and final ranking results for the Intelligent Candidate Discovery & Ranking Challenge. 
 
